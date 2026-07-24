@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Otica Plus: lentes de receta, lentes de sol, controles visuales, cristales y atención personalizada en Montevideo." />
+  <meta name="theme-color" content="#0b1724" />
+  <title>Otica Plus | Óptica en Montevideo</title>
+  <link rel="icon" href="assets/images/logo-otica-plus.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="inicio">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio de Otica Plus">
+        <img src="assets/images/logo-otica-plus.png" alt="Logo de Otica Plus" />
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#coleccion">Colección</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#cristales">Cristales</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+        <a class="nav-cta" href="#reserva">Reservar control</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-label="Presentación de Otica Plus">
+      <video class="hero-video" autoplay muted loop playsinline poster="assets/images/video-poster.jpg" aria-hidden="true">
+        <source src="assets/video/portada-optica-plus.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-shade"></div>
+      <div class="hero-orb hero-orb-one"></div>
+      <div class="hero-orb hero-orb-two"></div>
+
+      <div class="container hero-content reveal">
+        <span class="eyebrow">Óptica integral en Montevideo</span>
+        <h1>Ver bien también es <em>verte bien.</em></h1>
+        <p>
+          Encontrá el armazón que va con vos, elegí el cristal indicado y recibí atención personalizada para cuidar tu visión.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#reserva">Reservar control visual</a>
+          <a class="button button-ghost" href="#coleccion">Ver colección</a>
+        </div>
+        <div class="hero-points" aria-label="Beneficios principales">
+          <span>Atención personalizada</span>
+          <span>Amplia variedad</span>
+          <span>Consultas por WhatsApp</span>
+        </div>
+      </div>
+
+      <div class="hero-brand-cover" aria-hidden="true">
+        <span>Otica Plus</span>
+        <small>Tu mirada, nuestra prioridad</small>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Información destacada">
+      <div class="container trust-grid">
+        <article>
+          <strong>+250</strong>
+          <span>modelos para elegir</span>
+        </article>
+        <article>
+          <strong>6</strong>
+          <span>servicios especializados</span>
+        </article>
+        <article>
+          <strong>1 a 1</strong>
+          <span>asesoramiento personalizado</span>
+        </article>
+        <article>
+          <strong>Montevideo</strong>
+          <span>atención presencial</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section collection" id="coleccion">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow dark">Nuestra colección</span>
+            <h2>Un estilo para cada mirada</h2>
+          </div>
+          <p>Modelos clásicos, modernos, deportivos e infantiles. Te ayudamos a elegir según tu rostro, uso y personalidad.</p>
+        </div>
+
+        <div class="collection-grid">
+          <article class="collection-card collection-large reveal">
+            <img src="assets/images/exhibidor-lentes.jpg" alt="Exhibidor con distintos modelos de lentes" loading="lazy" />
+            <div class="card-overlay">
+              <span>Más elegidos</span>
+              <h3>Armazones de receta</h3>
+              <p>Livianos, resistentes y cómodos para todos los días.</p>
+              <button class="text-link catalog-trigger" data-category="Armazones de receta">Consultar modelos</button>
+            </div>
+          </article>
+
+          <article class="collection-card reveal">
+            <img src="assets/images/lentes-sol-producto.png" alt="Lentes de sol de diseño moderno" loading="lazy" />
+            <div class="card-overlay">
+              <span>Protección y diseño</span>
+              <h3>Lentes de sol</h3>
+              <p>Opciones con protección UV para acompañarte todo el año.</p>
+              <button class="text-link catalog-trigger" data-category="Lentes de sol">Consultar modelos</button>
+            </div>
+          </article>
+
+          <article class="collection-card accent-card reveal">
+            <div class="accent-content">
+              <span class="mini-label">Atención especial</span>
+              <h3>Línea infantil</h3>
+              <p>Armazones flexibles, livianos y pensados para acompañar su ritmo.</p>
+              <button class="button button-dark catalog-trigger" data-category="Línea infantil">Ver opciones</button>
+            </div>
+            <img src="assets/images/control-visual-infantil.jpg" alt="Control visual infantil" loading="lazy" />
+          </article>
+        </div>
+
+        <div class="catalog-pills reveal" aria-label="Categorías disponibles">
+          <button class="catalog-trigger" data-category="Lentes para pantallas">Pantallas</button>
+          <button class="catalog-trigger" data-category="Multifocales">Multifocales</button>
+          <button class="catalog-trigger" data-category="Lentes de contacto">Lentes de contacto</button>
+          <button class="catalog-trigger" data-category="Deportivos">Deportivos</button>
+          <button class="catalog-trigger" data-category="Accesorios">Accesorios</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="servicios">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <span class="eyebrow">Servicios</span>
+          <h2>Todo lo que necesitás en un solo lugar</h2>
+          <p>Desde el control visual hasta la entrega y el ajuste final de tus lentes.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="icon-box" aria-hidden="true">01</div>
+            <h3>Control visual</h3>
+            <p>Evaluación de tu agudeza visual y orientación para encontrar la corrección indicada.</p>
+            <a href="#reserva">Reservar horario</a>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon-box" aria-hidden="true">02</div>
+            <h3>Atención infantil</h3>
+            <p>Un espacio cómodo y paciente para acompañar el cuidado visual de niños y niñas.</p>
+            <a href="#reserva">Agendar consulta</a>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon-box" aria-hidden="true">03</div>
+            <h3>Asesoramiento de imagen</h3>
+            <p>Te ayudamos a elegir forma, color y tamaño según tus facciones y estilo personal.</p>
+            <a href="#probador">Probar un marco</a>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon-box" aria-hidden="true">04</div>
+            <h3>Armado y ajustes</h3>
+            <p>Adaptación, centrado y ajuste para que tus lentes queden cómodos y funcionen correctamente.</p>
+            <a class="whatsapp-link" href="#contacto">Consultar</a>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon-box" aria-hidden="true">05</div>
+            <h3>Lentes de contacto</h3>
+            <p>Opciones diarias, mensuales y especiales, con orientación para colocación y cuidado.</p>
+            <a class="whatsapp-link" href="#contacto">Solicitar información</a>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon-box" aria-hidden="true">06</div>
+            <h3>Presupuestos por WhatsApp</h3>
+            <p>Enviá tu receta, consultá disponibilidad y recibí atención sin moverte de tu casa.</p>
+            <a class="whatsapp-link" href="#contacto">Enviar consulta</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visual-care">
+      <div class="container split-grid">
+        <div class="image-stack reveal">
+          <img class="main-image" src="assets/images/examen-lampara.jpg" alt="Profesional realizando un examen visual" loading="lazy" />
+          <img class="floating-image" src="assets/images/foroptero-mano.jpg" alt="Instrumento para medir la visión" loading="lazy" />
+          <div class="floating-note">
+            <strong>Atención profesional</strong>
+            <span>Evaluación cuidadosa y personalizada</span>
+          </div>
+        </div>
+
+        <div class="split-copy reveal">
+          <span class="eyebrow dark">Cuidado visual</span>
+          <h2>Tu visión merece una atención precisa</h2>
+          <p>
+            No todos los ojos ni todas las rutinas necesitan lo mismo. Por eso comenzamos escuchándote: cuánto tiempo usás pantallas, si conducís, estudiás, trabajás al aire libre o necesitás una solución multifocal.
+          </p>
+          <ul class="check-list">
+            <li>Evaluación de agudeza visual</li>
+            <li>Orientación según hábitos y necesidades</li>
+            <li>Toma de medidas para un centrado correcto</li>
+            <li>Seguimiento y ajuste posterior</li>
+          </ul>
+          <a class="button button-dark" href="#reserva">Coordinar una evaluación</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lens-section" id="cristales">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Cristales</span>
+            <h2>La tecnología detrás de una mejor visión</h2>
+          </div>
+          <p>Elegimos el tipo de cristal y tratamiento en función de tu receta, rutina y presupuesto.</p>
+        </div>
+
+        <div class="lens-tabs reveal" role="tablist" aria-label="Tipos de cristales">
+          <button class="lens-tab active" role="tab" aria-selected="true" data-tab="blue">Filtro azul</button>
+          <button class="lens-tab" role="tab" aria-selected="false" data-tab="anti">Antirreflejo</button>
+          <button class="lens-tab" role="tab" aria-selected="false" data-tab="photo">Fotocromáticos</button>
+          <button class="lens-tab" role="tab" aria-selected="false" data-tab="multi">Multifocales</button>
+          <button class="lens-tab" role="tab" aria-selected="false" data-tab="sun">Polarizados</button>
+        </div>
+
+        <div class="lens-panel reveal" id="lens-panel">
+          <div>
+            <span class="panel-kicker">Ideal para pantallas</span>
+            <h3 id="lens-title">Filtro azul</h3>
+            <p id="lens-description">Ayuda a disminuir reflejos y mejora el confort visual en jornadas prolongadas frente a celulares, computadoras y tablets.</p>
+            <ul id="lens-benefits">
+              <li>Mayor comodidad en el trabajo o estudio</li>
+              <li>Menos reflejos molestos</li>
+              <li>Disponible con o sin aumento</li>
+            </ul>
+            <button class="button button-primary catalog-trigger" data-category="Cristales con filtro azul">Consultar opciones</button>
+          </div>
+          <div class="lens-visual" aria-hidden="true">
+            <div class="lens-circle lens-one"></div>
+            <div class="lens-circle lens-two"></div>
+            <span>Blue<br />Filter</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section try-on" id="probador">
+      <div class="container try-grid">
+        <div class="try-copy reveal">
+          <span class="eyebrow dark">Experiencia digital</span>
+          <h2>Probá un armazón desde tu celular</h2>
+          <p>Subí una foto de frente y usá el control de tamaño para ver una aproximación de cómo te quedaría un marco.</p>
+          <div class="try-steps">
+            <span><b>1</b> Subí tu foto</span>
+            <span><b>2</b> Ajustá el tamaño</span>
+            <span><b>3</b> Consultanos el modelo</span>
+          </div>
+        </div>
+
+        <div class="try-tool reveal">
+          <div class="photo-stage" id="photo-stage">
+            <div class="stage-placeholder" id="stage-placeholder">
+              <span>Tu foto aparece acá</span>
+              <small>Recomendación: usá una imagen de frente y con buena luz.</small>
+            </div>
+            <img id="uploaded-photo" alt="Foto cargada para probar armazón" />
+            <svg class="virtual-glasses" id="virtual-glasses" viewBox="0 0 500 180" aria-hidden="true">
+              <path d="M40 45 Q125 10 215 45 L285 45 Q375 10 460 45 L445 130 Q365 165 290 120 Q275 95 250 95 Q225 95 210 120 Q135 165 55 130 Z" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round"/>
+              <path d="M215 53 Q250 35 285 53" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round"/>
+              <path d="M45 55 L5 30 M455 55 L495 30" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="try-controls">
+            <label class="upload-button">
+              <input type="file" id="photo-upload" accept="image/*" />
+              Subir una foto
+            </label>
+            <label class="range-label" for="glasses-size">Tamaño del marco</label>
+            <input type="range" id="glasses-size" min="55" max="115" value="82" />
+            <button class="button button-dark catalog-trigger" data-category="Armazón del probador virtual">Consultar este estilo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section promo-section">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <span class="eyebrow">Beneficios</span>
+          <h2>Promociones pensadas para vos</h2>
+          <p>Consultá condiciones, medios de pago y disponibilidad directamente por WhatsApp.</p>
+        </div>
+        <div class="promo-grid">
+          <article class="promo-card reveal">
+            <span class="promo-number">01</span>
+            <h3>Segundo par con beneficio</h3>
+            <p>Ideal para combinar un lente de uso diario con uno para sol o pantallas.</p>
+            <button class="text-link catalog-trigger" data-category="Promoción segundo par">Consultar promoción</button>
+          </article>
+          <article class="promo-card featured reveal">
+            <span class="promo-badge">Destacada</span>
+            <span class="promo-number">02</span>
+            <h3>Control visual + asesoramiento</h3>
+            <p>Reservá tu evaluación y recibí acompañamiento para elegir la mejor solución.</p>
+            <a class="button button-light" href="#reserva">Reservar ahora</a>
+          </article>
+          <article class="promo-card reveal">
+            <span class="promo-number">03</span>
+            <h3>Cuotas y medios de pago</h3>
+            <p>Opciones para que puedas acceder al armazón y cristal que necesitás.</p>
+            <button class="text-link catalog-trigger" data-category="Financiación y medios de pago">Ver condiciones</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="nosotros">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span class="eyebrow dark">Sobre Otica Plus</span>
+          <h2>Una óptica cercana, moderna y comprometida</h2>
+          <p>
+            Creamos una experiencia simple y humana: escuchamos tus necesidades, explicamos cada alternativa con claridad y te acompañamos desde la elección hasta el ajuste final.
+          </p>
+          <p>
+            Trabajamos con opciones para todas las edades, distintos estilos y diferentes presupuestos, manteniendo siempre el foco en la comodidad y el cuidado visual.
+          </p>
+          <div class="about-values">
+            <div><strong>Claridad</strong><span>Te explicamos cada opción.</span></div>
+            <div><strong>Cercanía</strong><span>Atención personalizada.</span></div>
+            <div><strong>Calidad</strong><span>Productos seleccionados.</span></div>
+          </div>
+        </div>
+        <div class="about-gallery reveal">
+          <img class="about-a" src="assets/images/interior-optica.jpg" alt="Interior de una óptica con exhibidores" loading="lazy" />
+          <img class="about-b" src="assets/images/prueba-armazon.jpg" alt="Persona probándose un armazón" loading="lazy" />
+          <img class="about-c" src="assets/images/examen-foroptero.jpg" alt="Examen visual con foróptero" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <span class="eyebrow dark">Opiniones</span>
+          <h2>Personas que ya eligieron ver mejor</h2>
+        </div>
+        <div class="testimonial-grid">
+          <blockquote class="testimonial-card reveal">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>“Me explicaron las diferencias entre los cristales sin apurarme y encontré un marco que realmente me queda cómodo.”</p>
+            <footer><strong>Camila R.</strong><span>Montevideo</span></footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>“La atención con mi hijo fue excelente. Se tomó el tiempo necesario y salió encantado con sus nuevos lentes.”</p>
+            <footer><strong>Federico M.</strong><span>Montevideo</span></footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>“Mandé la receta por WhatsApp, me pasaron opciones y después fui al local a probarlas. Muy práctico.”</p>
+            <footer><strong>Lucía P.</strong><span>Montevideo</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking" id="reserva">
+      <div class="container booking-grid">
+        <div class="booking-copy reveal">
+          <span class="eyebrow">Reservas</span>
+          <h2>Coordiná tu control visual</h2>
+          <p>Completá tus datos y te llevamos a WhatsApp con el mensaje listo para confirmar el horario.</p>
+          <div class="booking-contact">
+            <a href="tel:+59899366787"><span>Teléfono</span><strong>099 366 787</strong></a>
+            <a href="mailto:contacto@oticaplus.com.uy"><span>Correo</span><strong>contacto@oticaplus.com.uy</strong></a>
+            <div><span>Ubicación</span><strong>Montevideo, Uruguay</strong></div>
+          </div>
+        </div>
+
+        <form class="booking-form reveal" id="booking-form">
+          <div class="form-row">
+            <label>Nombre y apellido
+              <input type="text" name="name" autocomplete="name" required placeholder="Ej.: María Pérez" />
+            </label>
+            <label>Teléfono
+              <input type="tel" name="phone" autocomplete="tel" required placeholder="Ej.: 099 123 456" />
+            </label>
+          </div>
+          <label>Tipo de consulta
+            <select name="service" required>
+              <option value="">Seleccionar</option>
+              <option>Control visual para adulto</option>
+              <option>Control visual infantil</option>
+              <option>Consulta por lentes de contacto</option>
+              <option>Asesoramiento de armazones</option>
+              <option>Ajuste o reparación</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>Día preferido
+              <input type="date" name="date" required />
+            </label>
+            <label>Horario preferido
+              <select name="time" required>
+                <option value="">Seleccionar</option>
+                <option>09:00 a 12:00</option>
+                <option>12:00 a 15:00</option>
+                <option>15:00 a 18:00</option>
+                <option>18:00 a 20:00</option>
+              </select>
+            </label>
+          </div>
+          <label>Comentario opcional
+            <textarea name="message" rows="4" placeholder="Podés contarnos qué necesitás o indicar si tenés receta."></textarea>
+          </label>
+          <button class="button button-primary full" type="submit">Continuar por WhatsApp</button>
+          <small class="form-note">La reserva queda confirmada cuando recibís nuestra respuesta.</small>
+        </form>
+      </div>
+    </section>
+
+    <section class="section faq-section">
+      <div class="container faq-grid">
+        <div class="faq-title reveal">
+          <span class="eyebrow dark">Preguntas frecuentes</span>
+          <h2>Antes de visitarnos</h2>
+          <p>Estas son algunas de las dudas más comunes. También podés escribirnos directamente.</p>
+          <a class="button button-dark whatsapp-link" href="#contacto">Hacer otra consulta</a>
+        </div>
+        <div class="accordion reveal">
+          <details open>
+            <summary>¿Tengo que llevar receta?</summary>
+            <p>Podés traer una receta vigente o reservar un control visual para orientarte sobre la corrección necesaria.</p>
+          </details>
+          <details>
+            <summary>¿Puedo mandar mi receta por WhatsApp?</summary>
+            <p>Sí. Podés enviarla en una foto clara y te orientamos sobre opciones de cristales, armazones y presupuesto.</p>
+          </details>
+          <details>
+            <summary>¿Trabajan con lentes para niños?</summary>
+            <p>Sí. Contamos con opciones infantiles resistentes, flexibles y livianas, además de atención adaptada a cada edad.</p>
+          </details>
+          <details>
+            <summary>¿Hacen ajustes y reparaciones?</summary>
+            <p>Realizamos ajustes habituales y evaluamos cada reparación según el material y el estado del armazón.</p>
+          </details>
+          <details>
+            <summary>¿Tienen financiación?</summary>
+            <p>Contamos con diferentes medios de pago. Consultanos por las opciones vigentes al momento de tu compra.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-card reveal">
+          <span class="eyebrow">Contacto</span>
+          <h2>Estamos en Montevideo</h2>
+          <p>Visitá nuestro espacio o escribinos para consultar por modelos, recetas, horarios y promociones.</p>
+          <ul>
+            <li><span>Dirección</span><strong>Montevideo, Uruguay</strong></li>
+            <li><span>WhatsApp</span><a href="https://wa.me/59899366787" target="_blank" rel="noopener">099 366 787</a></li>
+            <li><span>Correo</span><a href="mailto:contacto@oticaplus.com.uy">contacto@oticaplus.com.uy</a></li>
+            <li><span>Horario</span><strong>Lun. a sáb. · 09:00 a 19:00</strong></li>
+          </ul>
+          <a class="button button-primary" href="https://wa.me/59899366787?text=Hola%20Otica%20Plus,%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+        <div class="map-wrap reveal">
+          <iframe title="Mapa de Montevideo" src="https://www.google.com/maps?q=Montevideo%2C%20Uruguay&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map-label"><strong>Otica Plus</strong><span>Montevideo, Uruguay</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/images/logo-otica-plus.png" alt="Otica Plus" />
+        <p>Atención visual, estilo y cercanía.</p>
+      </div>
+      <div>
+        <h3>Explorar</h3>
+        <a href="#coleccion">Colección</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#cristales">Cristales</a>
+        <a href="#reserva">Reservas</a>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <a href="https://wa.me/59899366787" target="_blank" rel="noopener">099 366 787</a>
+        <a href="mailto:contacto@oticaplus.com.uy">contacto@oticaplus.com.uy</a>
+        <span>Montevideo, Uruguay</span>
+      </div>
+      <div>
+        <h3>Horarios</h3>
+        <span>Lunes a viernes</span>
+        <strong>09:00–19:00</strong>
+        <span>Sábados</span>
+        <strong>09:00–14:00</strong>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="current-year"></span> Otica Plus. Todos los derechos reservados.</span>
+      <span>Sitio optimizado para celular y computadora.</span>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/59899366787?text=Hola%20Otica%20Plus,%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener" aria-label="Consultar por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M19.11 17.21c-.27-.14-1.59-.78-1.84-.87-.25-.09-.43-.14-.61.14-.18.27-.7.87-.86 1.05-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.35-.81-.72-1.36-1.61-1.52-1.88-.16-.27-.02-.42.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.46.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.45-.46-.61-.47h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.26 0 1.33.98 2.62 1.11 2.81.14.18 1.92 2.93 4.65 4.11.65.28 1.16.45 1.55.58.65.21 1.24.18 1.71.11.52-.08 1.59-.65 1.81-1.28.23-.63.23-1.17.16-1.28-.07-.11-.25-.18-.52-.32zM16.02 3.2c-7.08 0-12.83 5.73-12.83 12.8 0 2.26.59 4.47 1.71 6.41L3.08 29l6.75-1.77a12.85 12.85 0 0 0 6.18 1.57h.01c7.08 0 12.83-5.73 12.83-12.8 0-3.42-1.34-6.64-3.76-9.05a12.76 12.76 0 0 0-9.07-3.75zm0 23.44h-.01a10.65 10.65 0 0 1-5.43-1.49l-.39-.23-4.01 1.05 1.07-3.9-.25-.4a10.62 10.62 0 0 1-1.63-5.67c0-5.87 4.78-10.64 10.66-10.64 2.85 0 5.52 1.11 7.54 3.12a10.57 10.57 0 0 1 3.12 7.52c0 5.87-4.78 10.64-10.67 10.64z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <div class="modal" id="consult-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Cerrar ventana">×</button>
+      <span class="eyebrow dark">Consulta rápida</span>
+      <h2 id="modal-title">Consultar modelos</h2>
+      <p id="modal-copy">Contanos qué estás buscando y te respondemos por WhatsApp.</p>
+      <form id="catalog-form">
+        <label>Tu nombre
+          <input type="text" name="catalogName" required placeholder="Nombre" />
+        </label>
+        <label>¿Qué estás buscando?
+          <textarea name="catalogMessage" rows="4" required></textarea>
+        </label>
+        <button class="button button-primary full" type="submit">Enviar por WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
